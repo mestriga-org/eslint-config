@@ -208,7 +208,7 @@ importers:
         specifier: 'catalog:'
         version: 10.16.0
       node:
-        specifier: runtime:^26.13.1
+        specifier: runtime:^26.14.0
         version: runtime:26.14.0
 
 packages:
