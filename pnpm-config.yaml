@@ -3,11 +3,11 @@ disallowWorkspaceCycles: true
 catalogPrune: true
 minimumReleaseAgeExcludePrune: true
 resolutionMode: lowest-direct
-dedupePeers: true
 strictPeerDependencies: true
 hoist: false
 
 lockfile:
+  format: v13
   includeResolutionSettings: true
   integrityTarget: tar
 

@@ -11,7 +11,7 @@
 *.yaml text whitespace=tabwidth=2,tab-in-indent
 *.yml  text whitespace=tabwidth=2,tab-in-indent
 
-pnpm-lock.yaml      eol=lf
+pnpm-lock.yaml      eol=lf whitespace=tabwidth=2
 pnpm-workspace.yaml eol=lf
 
 .github/workflows/actions.lock text whitespace=tabwidth=2,tab-in-indent eol=lf
