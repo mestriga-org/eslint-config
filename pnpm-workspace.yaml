@@ -15,4 +15,5 @@ nodeOptions: >-
   --tls-min-v1.3
 
 catalog:
+  '@antfu/eslint-config': ^10.0.0
   eslint: ^10.17.0
