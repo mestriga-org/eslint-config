@@ -186,6 +186,7 @@ snapshots:
 		"excludeLinksFromLockfile": false,
 		"integrityTarget": "tar",
 		"linkWorkspacePackages": false,
+		"projectScopedOptionalPeers": true,
 		"catalogs": {
 			"default": {
 				"eslint": {

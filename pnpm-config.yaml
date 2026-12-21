@@ -1,20 +1,19 @@
+audit:
+  ignorePrune: true
 autoDedupe: true
-disallowWorkspaceCycles: true
 catalogPrune: true
-minimumReleaseAgeExcludePrune: true
-resolutionMode: lowest-direct
-strictPeerDependencies: true
-hoist: false
-
+dedupeDirectDeps: true
+disallowWorkspaceCycles: true
+enablePrePostScripts: false
 lockfile:
   format: v13
   includeResolutionSettings: true
   integrityTarget: tar
-
-enablePrePostScripts: false
-
-audit:
-  ignorePrune: true
-
-dedupeDirectDeps: true
+minimumReleaseAgeExcludePrune: true
+nodeLinker:
+  type: isolated
+  hoist: false
+projectScopedOptionalPeers: true
+resolutionMode: lowest-direct
+strictPeerDependencies: true
 trustPolicyExcludePrune: true
