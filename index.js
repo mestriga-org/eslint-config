@@ -83,6 +83,7 @@ function factory(options = {}, ...userConfigs) {
 							'dangerouslyAllowAllBuilds',
 							'dedupeInjectedDeps',
 							'dedupePeerDependents',
+							'dedupePeers',
 							'deployAllFiles',
 							'dlxCacheMaxAge',
 							'embedReadme',
