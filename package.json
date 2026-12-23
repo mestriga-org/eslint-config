@@ -23,7 +23,7 @@
 		"lint": "NODE_OPTIONS=$NODE_OPTIONS' --disable-proto=throw --permission --allow-fs-read=* --allow-worker' eslint --max-warnings=0 --concurrency=auto"
 	},
 	"peerDependencies": {
-		"eslint": "^10.0.0"
+		"eslint": "^10.17.0"
 	},
 	"dependencies": {
 		"@antfu/eslint-config": "^10.0.0",
