@@ -26,6 +26,9 @@
 		"@antfu/eslint-config": "^10.0.0",
 		"eslint-plugin-erasable-syntax-only": "^0.7.3"
 	},
+	"peerDependencies": {
+		"eslint": "^10.0.0"
+	},
 	"devDependencies": {
 		"eslint": "catalog:"
 	}
