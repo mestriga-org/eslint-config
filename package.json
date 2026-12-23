@@ -20,7 +20,7 @@
 		"npm": "<0"
 	},
 	"scripts": {
-		"lint": "NODE_OPTIONS=$NODE_OPTIONS' --disable-proto=throw --permission --allow-fs-read=* --allow-worker' eslint --max-warnings=0 --concurrency=auto"
+		"lint": "NODE_OPTIONS=$NODE_OPTIONS' --no-addons --disable-proto=throw --permission --allow-fs-read=* --allow-worker' eslint --max-warnings=0 --concurrency=auto"
 	},
 	"peerDependencies": {
 		"eslint": "^10.0.0"

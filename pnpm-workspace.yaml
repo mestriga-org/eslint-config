@@ -5,7 +5,6 @@ catalogMode: prefer
 
 nodeOptions: >-
   ${NODE_OPTIONS- }
-  --no-addons
   --disable-proto=delete
   --force-context-aware
   --force-node-api-uncaught-exceptions-policy
