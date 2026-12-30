@@ -13,6 +13,10 @@ nodeOptions: >-
   --throw-deprecation
   --tls-min-v1.3
 
+permissions:
+  rules: { }
+  unused: prune
+
 catalog:
   entries:
     eslint: ^10.17.0
