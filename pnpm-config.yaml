@@ -1,7 +1,6 @@
 audit:
   ignorePrune: true
 autoDedupe: true
-catalogPrune: true
 dedupeDirectDeps: true
 disallowWorkspaceCycles: true
 enablePrePostScripts: false
