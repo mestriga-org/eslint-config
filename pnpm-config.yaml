@@ -1,9 +1,11 @@
+addMissingPeerTypes: true
 audit:
   ignorePrune: true
 autoDedupe: true
 dedupeDirectDeps: true
 disallowWorkspaceCycles: true
 enablePrePostScripts: false
+extendNodePath: false
 lockfile:
   format: v13
   includeResolutionSettings: true

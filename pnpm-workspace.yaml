@@ -4,14 +4,13 @@ include:
 catalogMode: prefer
 
 nodeOptions: >-
-  ${NODE_OPTIONS- }
+  ${NODE_OPTIONS?}
   --disable-proto=delete
   --force-context-aware
   --force-node-api-uncaught-exceptions-policy
   --frozen-intrinsics
   --no-global-search-paths
   --throw-deprecation
-  --tls-min-v1.3
 
 permissions:
   rules: { }
